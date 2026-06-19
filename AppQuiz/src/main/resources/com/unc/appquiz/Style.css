@@ -1,0 +1,22 @@
+.Container{
+    -fx-background-color : lightblue ;
+    -fx-alignment : center; 
+    -fx-spacing : 15;
+}
+.Subject{
+    -fx-font-size: 40;
+    -fx-fill : red;
+    -fx-font-weight:bold;
+     -fx-stroke: yellow;          /* Đổi thành màu viền chữ */
+    -fx-stroke-width: 1.5px;     /* Độ dày của viền chữ */
+}
+.button{
+    -fx-background-color: blue;
+    -fx-font-size: 15;
+    -fx-text-fill : white;
+    -fx-padding: 10;
+}
+
+.button:hover {
+    -fx-background-color: darkblue;
+}

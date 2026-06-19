@@ -1,0 +1,30 @@
+.Container{
+    -fx-background-color : #FFFFFF ;
+     -fx-text-fill : #000000 ;
+         -fx-alignment : center; 
+    -fx-spacing : 15;
+}
+.Subject{
+    -fx-font-size: 40;
+    -fx-fill :#000000 ;
+    -fx-font-weight:bold;
+     -fx-stroke: yellow;          /* Đổi thành màu viền chữ */
+    -fx-stroke-width: 1.5px;     /* Độ dày của viền chữ */
+}
+
+.button{
+    -fx-background-color:#cc00cc;
+    -fx-font-size: 15;
+    -fx-text-fill: #000000;
+    -fx-padding: 10;
+}
+
+.button:hover {
+    -fx-background-color: darkblue;
+}
+
+
+/* Định dạng chung cho các chữ (Label, Text) */
+* {
+     -fx-font-family: "Arial";
+}
